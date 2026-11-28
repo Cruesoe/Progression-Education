@@ -1,106 +1,107 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ResearchProjectDef>
-		<defName>Ferny_RoughCrib</defName>
-		<label>rough crib</label>
-		<description>Make simple woven cribs for babies from basic natural materials.</description>
-		<baseCost>200</baseCost>
-		<prerequisites>
-			<li MayRequire="OskarPotocki.VFE.Tribals">VFET_Furniture</li>
-		</prerequisites>
-		<researchViewX>0.00</researchViewX>
-		<researchViewY>2.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Neolithic</techLevel>
-		<tags>
-			<li>ClassicStart</li>
-		</tags>
-	</ResearchProjectDef>
-	<ResearchProjectDef>
-		<defName>Ferny_NeolithicEducation</defName>
-		<label>education</label>
-		<description>Organize the earliest classrooms with class chimes, lesson stones, and rough desks.</description>
-		<baseCost>350</baseCost>
-		<prerequisites>
-			<li>Stonecutting</li>
-		</prerequisites>
-		<researchViewX>0.00</researchViewX>
-		<researchViewY>0.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Neolithic</techLevel>
-		<tags>
-			<li>ClassicStart</li>
-		</tags>
-	</ResearchProjectDef>
-	<ResearchProjectDef>
-		<defName>Ferny_SchoolDesk</defName>
-		<label>classrooms</label>
-		<description>Build blackboards, school desks and school bells to hold classes.</description>
-		<baseCost>450</baseCost>
-		<researchViewX>1.00</researchViewX>
-		<researchViewY>0.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Medieval</techLevel>
-		<tags>
-			<li>ClassicStart</li>
-		</tags>
-		<prerequisites>
-			<li>Ferny_NeolithicEducation</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef>
-		<defName>Ferny_IndustrialEducation</defName>
-		<label>whiteboards</label>
-		<description>Produce marker-friendly classroom boards that are cleaner and clearer than chalk boards.</description>
-		<baseCost>600</baseCost>
-		<prerequisites>
-			<li>Ferny_SchoolDesk</li>
-		</prerequisites>
-		<researchViewX>2.00</researchViewX>
-		<researchViewY>0.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Industrial</techLevel>
-	</ResearchProjectDef>
-	<ResearchProjectDef>
-		<defName>Ferny_FirearmStation</defName>
-		<label>firearm station</label>
-		<description>Build safe target stations and training rifles for structured firearm classes.</description>
-		<baseCost>500</baseCost>
-		<prerequisites>
-			<li>Ferny_NeolithicEducation</li>
-			<li>Gunsmithing</li>
-		</prerequisites>
-		<researchViewX>2.00</researchViewX>
-		<researchViewY>1.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Industrial</techLevel>
-	</ResearchProjectDef>
-	<ResearchProjectDef>
-		<defName>Ferny_Projector</defName>
-		<label>electric classrooms</label>
-		<description>Build projectors and electric school bells for powered classrooms.</description>
-		<baseCost>650</baseCost>
-		<researchViewX>3.00</researchViewX>
-		<researchViewY>0.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Industrial</techLevel>
-		<prerequisites>
-			<li>Ferny_IndustrialEducation</li>
-			<li>Electricity</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef>
-		<defName>Ferny_TouchscreenSchoolDesk</defName>
-		<label>spacer classrooms</label>
-		<description>Build holo-educator screens and touchscreen school desks.</description>
-		<baseCost>1000</baseCost>
-		<researchViewX>4.00</researchViewX>
-		<researchViewY>0.00</researchViewY>
-		<tab>Education_Tab</tab>
-		<techLevel>Spacer</techLevel>
-		<prerequisites>
-			<li>Fabrication</li>
-			<li>Ferny_Projector</li>
-		</prerequisites>
-	</ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_RoughCrib</defName>
+    <label>rough crib</label>
+    <description>Make simple woven cribs for babies from basic natural materials.</description>
+    <baseCost>200</baseCost>
+    <prerequisites>
+      <li MayRequire="OskarPotocki.VFE.Tribals">VFET_Furniture</li>
+    </prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_NeolithicEducation</defName>
+    <label>education</label>
+    <description>Organize the earliest classrooms with class chimes, lesson stones, and rough desks.</description>
+    <baseCost>350</baseCost>
+    <prerequisites>
+      <li>Stonecutting</li>
+    </prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Neolithic</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_SchoolDesk</defName>
+    <label>classrooms</label>
+    <description>Build blackboards, school desks and school bells to hold classes.</description>
+    <baseCost>450</baseCost>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Medieval</techLevel>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+    <prerequisites>
+      <li>Ferny_NeolithicEducation</li>
+      <li MayRequireAnyOf="ferny.progressionfurniture,cruesoe.progressionlessfurniture">Ferny_WindowWall</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_IndustrialEducation</defName>
+    <label>whiteboards</label>
+    <description>Produce marker-friendly classroom boards that are cleaner and clearer than chalk boards.</description>
+    <baseCost>600</baseCost>
+    <prerequisites>
+      <li>Ferny_SchoolDesk</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Industrial</techLevel>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_FirearmStation</defName>
+    <label>firearm station</label>
+    <description>Build safe target stations and training rifles for structured firearm classes.</description>
+    <baseCost>500</baseCost>
+    <prerequisites>
+      <li>Ferny_NeolithicEducation</li>
+      <li>Gunsmithing</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Industrial</techLevel>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_Projector</defName>
+    <label>electric classrooms</label>
+    <description>Build projectors and electric school bells for powered classrooms.</description>
+    <baseCost>650</baseCost>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Ferny_IndustrialEducation</li>
+      <li>Electricity</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_TouchscreenSchoolDesk</defName>
+    <label>spacer classrooms</label>
+    <description>Build holo-educator screens and touchscreen school desks.</description>
+    <baseCost>1000</baseCost>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <tab>Education_Tab</tab>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>Fabrication</li>
+      <li>Ferny_Projector</li>
+    </prerequisites>
+  </ResearchProjectDef>
 </Defs>
